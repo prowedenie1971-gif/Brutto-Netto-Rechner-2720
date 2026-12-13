@@ -1,0 +1,9 @@
+{
+  "name": "Brutto-Netto Rechner 2027",
+  "short_name": "Netto2027",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": []
+}
